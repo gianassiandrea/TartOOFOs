@@ -57,7 +57,7 @@ leakCanary = "2.14"
 
 # Testing
 junit = "4.13.2"
-truth = "1.4.4"
+truth = "1.4.5"
 turbine = "1.2.0"
 mockk = "1.13.16"
 coroutinesTest = "1.10.2"
